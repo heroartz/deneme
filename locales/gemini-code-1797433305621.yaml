@@ -1,0 +1,84 @@
+# ==============================================================================
+# Minecraft RPG, Crates & Dungeons Localization File (en_US.yml)
+# Designed for multi-file testing & Translation Memory (TM) fuzzy matching
+# ==============================================================================
+
+crates:
+  prefix: "&8[&#FF55FF&lCrates&8] &r"
+  no_key: "&cYou need a {crate_name} &ckey to open this chest!"
+  inventory_full: "&cYour inventory is full! Clear a slot before opening a crate."
+  opening_broadcast: "<gradient:#ff55ff:#aa00aa><bold>RARE DROP!</bold></gradient> <yellow>%player_name%</yellow> <gray>won</gray> {reward_name} <gray>from a</gray> {crate_name}<gray>!</gray>"
+  hologram:
+    - "&#FF55FF&lMYTHIC CRATE"
+    - "&7Right-Click &8• &fOpen Crate"
+    - "&7Left-Click &8• &fPreview Rewards"
+    - "&eYou have {keys} key(s)"
+  tiers:
+    common: "&7Common"
+    rare: "&9Rare"
+    epic: "&5Epic"
+    legendary: "&#FFD700&lLegendary"
+    mythic: "<gradient:#ff0055:#ffcc00><bold>Mythic</bold></gradient>"
+  preview_menu:
+    title: "&8Previewing: {crate_name}"
+    chance_lore: "&7Win Chance: &e{chance}%"
+    claim_hint: "&aClick to preview item details!"
+
+skills:
+  level_up: |
+    &8&m----------------------------------------
+    &#55FF55&lSKILL LEVEL UP! &f{skill_name} &7({old_level} &8→ &e{new_level}&7)
+    &7Rewards:
+    &8• &a+{stat_bonus} {stat_name}
+    &8• &6+${money_reward} Coins
+    &8&m----------------------------------------
+  action_bar: "&c❤ %player_health%&8/&c%player_max_health%   &b✦ {mana}&8/&b{max_mana} Mana   &a+{xp} {skill} XP"
+  not_enough_mana: "&cNot enough Mana! You need &b{required} Mana &cto cast &e{ability}&c."
+  ability_ready: "&aYour &e{ability} &aability is ready to use!"
+  names:
+    mining: "&bMining"
+    combat: "&cCombat"
+    foraging: "&2Foraging"
+    enchanting: "&dEnchanting"
+    alchemy: "&5Alchemy"
+
+dungeons:
+  prefix: "&8[&#FF4D4D&lDungeons&8] &r"
+  party:
+    created: "&aDungeon party created! Invite players with &e/party invite <player>&a."
+    player_joined: "&e{player} &ajoined the dungeon party &8(&f{current}&8/&f{max}&8)&a."
+    player_left: "&e{player} &cleft the dungeon party."
+    not_leader: "&cOnly the party leader can start the dungeon run."
+    player_offline: "&cPlayer &e{target} &ccould not be found or is currently offline."
+  run:
+    entering: "<gray>Entering</gray> <red><bold>{dungeon_name}</bold></red> <dark_gray>(Difficulty: {difficulty})</dark_gray>"
+    wave_cleared: "&aWave &e{wave}&8/&e{total_waves} &acleared! Next wave starts in &e{seconds}s&a."
+    boss_spawned: "<gradient:#ff0000:#8b0000><bold>BOSS AWAKENED:</bold></gradient> <gold>{boss_name}</gold> <gray>has entered the arena!</gray>"
+    completed: "&6&lVICTORY! &7Dungeon cleared in &e{time} &7with &a{deaths} &7deaths."
+    failed: "&4&lDEFEAT! &7All party members have fallen."
+
+npcs:
+  blacksmith:
+    name: "&#FFD700&lMaster Blacksmith"
+    greeting: "<gold>[Blacksmith]</gold> <white>Welcome, %player_name%! Want me to reforge your gear?</white>"
+    options:
+      repair: "<green><bold>[Repair All Items]</bold></green> <hover:show_text:'<gray>Cost: <yellow>${cost}</yellow></gray>'><gray>(Click here)</gray></hover>"
+      reforge: "<aqua><bold>[Reforge Weapon]</bold></aqua> <hover:show_text:'<gray>Applies a random stat modifier</gray>'><gray>(Click here)</gray></hover>"
+      leave: "<red>[Goodbye]</red>"
+  quest_giver:
+    accepted: "&aQuest Started: &e{quest_name}"
+    progress: "&7Quest Progress &8(&e{quest_name}&8): &f{current}&8/&f{target}"
+    ready_to_claim: "<green>Quest complete! Click</green> <click:run_command:'/quests claim {id}'><yellow><bold>[CLAIM REWARD]</bold></yellow></click>"
+
+shop_gui:
+  title: "&8Server Shop &8» &7{category}"
+  buy_price: "&7Buy Price: &#55FF55${price}"
+  sell_price: "&7Sell Price: &e${price}"
+  controls:
+    - "&aLeft-Click &7to buy 1x"
+    - "&aShift + Left-Click &7to buy 64x"
+    - "&eRight-Click &7to sell 1x"
+    - "&eShift + Right-Click &7to sell all"
+  purchase_complete: "&aBought &e{amount}x {item} &afor &#55FF55${total}&a."
+  not_enough_money: "&cInsufficient funds! You need &e${missing} &cmore to buy this."
+  reloaded_fast: "&aShop configuration and language files reloaded in &e{ms}ms&a."
